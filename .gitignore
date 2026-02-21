@@ -1,0 +1,12 @@
+.DS_Store
+node_modules
+
+data/uploads/
+data/consultations.json
+
+.env
+.env.*
+
+work/loan_biseo_ver3.9/node_modules/
+work/
+data/

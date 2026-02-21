@@ -1,0 +1,5 @@
+name: loan-biseo-pro
+app: dockerfile
+options:
+  ports: 3000
+  dockerfile: Dockerfile

@@ -1,0 +1,11 @@
+.git
+.DS_Store
+node_modules
+npm-debug.log*
+
+work
+data
+*.zip
+
+.env
+.env.*
